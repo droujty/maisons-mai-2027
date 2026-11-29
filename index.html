@@ -186,6 +186,21 @@ tbody tr:hover td.lvl4{background:#f1d3d3}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:12.5px;color:var(--ink-3)}
 .tab .sm{display:none}@media(max-width:420px){.tab .lg{display:none}.tab .sm{display:inline}.tab{padding:9px 12px}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Autres pistes */
+.pc-grid{display:grid;gap:14px;grid-template-columns:1fr;margin-top:18px}
+@media(min-width:900px){.pc-grid{grid-template-columns:repeat(2,1fr)}}
+.pc-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;display:grid;gap:8px;box-shadow:var(--shadow);align-content:start}
+.pc-card p{margin:0;font-size:14px}
+.pc-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.pc-nb{font-size:12px;color:var(--ink-3);font-weight:600}
+.pc-lieu{font-size:13px;color:var(--ink-2)}
+.pc-badge{background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;white-space:nowrap}
+.pc-res{background:var(--warn-soft);border-radius:var(--radius-sm);padding:9px 12px;font-size:13.5px}
+.pc-res ul{margin:4px 0 0;padding-left:18px}
+.pc-links{display:flex;flex-wrap:wrap;gap:8px}
+.pc-link{font-size:13px;font-weight:600;border:1px solid var(--line-2);border-radius:999px;padding:4px 11px;text-decoration:none}
+.pc-reserve{padding-left:18px;display:grid;gap:8px;font-size:14px}
 </style>
 </head>
 <body>
@@ -205,6 +220,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:12.5px;col
   <div class="wrap" role="tablist">
     <button class="tab" role="tab" id="t-synthese" aria-controls="synthese" aria-selected="true" data-tab="synthese">Synthèse</button>
     <button class="tab" role="tab" id="t-maisons" aria-controls="maisons" aria-selected="false" data-tab="maisons"><span class="lg">Les 3 maisons</span><span class="sm">3 maisons</span></button>
+    <button class="tab" role="tab" id="t-pistes" aria-controls="pistes" aria-selected="false" data-tab="pistes"><span class="lg">Autres pistes</span><span class="sm">Pistes</span><span class="count">5</span></button>
     <button class="tab" role="tab" id="t-trajets" aria-controls="trajets" aria-selected="false" data-tab="trajets">Trajets</button>
     <button class="tab" role="tab" id="t-ecartees" aria-controls="ecartees" aria-selected="false" data-tab="ecartees"><span class="lg">Maisons écartées</span><span class="sm">Écartées</span><span class="count" id="c-out">14</span></button>
   </div>
@@ -737,6 +753,78 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:12.5px;col
     <div class="motif">Indisponibilité confirmée par Charlélie (26/11)</div>
     <div class="mini-trips"><span>Nantes</span><span class="t ">5 h 16 (507 km)</span><span>Curis-au-Mont-d'Or</span><span class="t ">4 h 17 (446 km)</span><span>Saint-Maur-des-Fossés</span><span class="t ">1 h 40 (113 km)</span><span>Annecy</span><span class="t ">5 h 18 (538 km)</span><span>Clermont-Ferrand</span><span class="t ">5 h 08 (482 km)</span></div>
   </article></div>
+  </section>
+
+  <!-- AUTRES PISTES (29/11/2026) -->
+  <section class="panel" id="pistes" role="tabpanel" aria-labelledby="t-pistes">
+    <h2>Autres pistes à étudier</h2>
+    <p class="lead">Trouvées le 29/11/2026 à votre demande. Ce ne sont pas les 3 maisons retenues : aucun propriétaire n'a été contacté et aucune demande de devis n'a été envoyée pour elles.</p>
+    <div class="notice" role="note">
+      <strong>À savoir avant de choisir</strong>
+      <ul>
+        <li>Aucune de ces pistes n'a de prix ni de disponibilité confirmés pour le 5-9 mai 2027 (4 nuits). Les tarifs cités sont des repères d'annonceur, jamais multipliés ni additionnés. On ne peut donc pas dire qu'elles tiennent dans le budget de 4 000 à 4 500 €.</li>
+        <li>Le séjour couvre le pont de l'Ascension (jeudi 6 mai) : les tarifs et disponibilités peuvent être particuliers.</li>
+        <li>Les maisons déjà écartées ne sont pas reprises. Les trajets sont des estimations Google, du centre de chaque ville au centre de la commune, sans trafic, depuis les 5 villes de départ, toutes sous 6 h 15.</li>
+      </ul>
+    </div>
+    <div class="pc-grid">
+    <article class="pc-card">
+      <div class="pc-top"><div><div class="pc-nb">Piste n° 1</div><h3>Château de Montchevreau</h3><div class="pc-lieu">Cosne-sur-Loire (58)</div></div><span class="pc-badge">Aucune demande envoyée</span></div>
+      <p><b>Couchage :</b> 21 couchages en 2 bâtiments : château (15) + dépendance (6) à 8 m. 11 chambres, 8 lits doubles + 5 simples + 2 lits bébé : 5 couples possibles.</p>
+      <p><b>Extérieur et activités :</b> Parc de 4 ha, piscine enterrée 6,4 × 3,4 m (petit bassin), barbecue.</p>
+      <p><b>Prix :</b> Indicatifs seulement (haute saison 2026) : semaine 4 320 €, week-end 1 972 €. Aucun tarif pour 4 nuits. <b>Disponibilité 5-9 mai :</b> inconnue.</p>
+      <p><b>Frais :</b> Ménage 180 € (Grandsgites) ou 150 € (Airbnb) : sources en désaccord. Taxe de séjour 1,50 €/nuit/adulte. Draps inclus. Serviettes 3,50 € pièce (Grandsgites) ou « linge de toilette inclus » (site) : en désaccord. Caution 500 €.</p>
+      <p><b>Trajet :</b> 4 h 22 max (Annecy) (centre-ville à centre-ville, sans trafic, estimation).</p>
+      <div class="pc-res"><b>Réserves</b><ul><li>Table de 20 places dans la salle à manger du château : 21 couverts non prévus dans cette pièce, solution non établie (la dépendance a sa propre salle à manger).</li><li>Piscine : « mai à septembre » sur Grandsgites, « disponible à certaines périodes » sur Airbnb. Ouverture début mai non confirmée.</li><li>Demeure de famille avec meubles précieux : le propriétaire demande beaucoup de soin avec 11 enfants.</li></ul></div>
+      <div class="pc-links"><a class="pc-link" href="https://chateau-de-montchevreau.com/" target="_blank" rel="noopener">Site du château</a> <a class="pc-link" href="https://www.grandsgites.com/gite-58-chateau-montchevreau-7495.htm" target="_blank" rel="noopener">Grandsgites réf. 7495</a> <a class="pc-link" href="https://www.airbnb.fr/rooms/772224487992879658" target="_blank" rel="noopener">Airbnb</a></div>
+    </article>
+    <article class="pc-card">
+      <div class="pc-top"><div><div class="pc-nb">Piste n° 2</div><h3>La Grand&#x27;Maison (Grand Bouy)</h3><div class="pc-lieu">Berry-Bouy (18), près de Bourges</div></div><span class="pc-badge">Aucune demande envoyée</span></div>
+      <p><b>Couchage :</b> 22 couchages en location exclusive de 2 bâtiments : maison principale (13) + Maison de Célestin (9). 6 lits doubles 160 cm : 5 couples possibles avec un double de plus. Les chambres annoncées diffèrent entre le site (6 + 3) et Vrbo (9).</p>
+      <p><b>Extérieur et activités :</b> Parc clos de 5 ha, étang, cabane dans les arbres, balançoire, badminton, pétanque, billard, salle de jeux, barque, vélos. Piscine salée chauffée sous abri (12 × 4 m sur le site, 14 × 4 m sur Vrbo).</p>
+      <p><b>Prix :</b> Aucun prix publié (la page de réservation en ligne n&#x27;en affiche aucun dans la capture). Linge de lit et serviettes inclus, pas de taxe de séjour d&#x27;après le site. Ménage, caution, acompte et annulation non lus. <b>Disponibilité 5-9 mai :</b> inconnue.</p>
+      
+      <p><b>Trajet :</b> 4 h 34 max (Annecy) (centre-ville à centre-ville, sans trafic, estimation).</p>
+      <div class="pc-res"><b>Réserves</b><ul><li>Repas à 21 ensemble : pas de table unique (cuisine 10 couverts, terrasse 16 places, 2e cuisine dans Célestin). Solution non établie.</li><li>Le site écrit que la maison principale accueille « l&#x27;été » : ouverture en mai et usage de la piscine non confirmés.</li><li>Au sud de Paris, moins à l&#x27;est / sud-est que votre préférence : à vous de trancher.</li></ul></div>
+      <div class="pc-links"><a class="pc-link" href="https://www.grand-bouy.com/grandmaison/" target="_blank" rel="noopener">Site Grand Bouy</a> <a class="pc-link" href="https://www.grand-bouy.com/reservation-en-ligne/" target="_blank" rel="noopener">Réservation en ligne</a> <a class="pc-link" href="https://www.vrbo.com/10046387ha" target="_blank" rel="noopener">Vrbo</a></div>
+    </article>
+    <article class="pc-card">
+      <div class="pc-top"><div><div class="pc-nb">Piste n° 3</div><h3>Château de Rivière</h3><div class="pc-lieu">Millay (58)</div></div><span class="pc-badge">Aucune demande envoyée</span></div>
+      <p><b>Couchage :</b> 24 couchages en location exclusive d&#x27;après nuitenchateau.fr. Chambres, lits et répartition en couples non documentés.</p>
+      <p><b>Extérieur et activités :</b> Parc de 12 ha, piscine extérieure, jacuzzi, terrain de jeux.</p>
+      <p><b>Prix :</b> « À partir de 901 € la nuit » : repère de l&#x27;annonceur, pas un prix de séjour. Ménage et petit-déjeuner en option, prix non donnés. <b>Disponibilité 5-9 mai :</b> inconnue.</p>
+      
+      <p><b>Trajet :</b> 5 h 23 max (Nantes), centre de Millay (centre-ville à centre-ville, sans trafic, estimation).</p>
+      <div class="pc-res"><b>Réserves</b><ul><li>Ouverture de la piscine en mai non confirmée.</li><li>Prix et conditions sont sur un site partenaire, non capturés. Adresse exacte non publiée : trajet mesuré sur le centre de Millay.</li></ul></div>
+      <div class="pc-links"><a class="pc-link" href="https://nuitenchateau.fr/chateau/chateau-de-riviere-millay/" target="_blank" rel="noopener">nuitenchateau.fr</a></div>
+    </article>
+    <article class="pc-card">
+      <div class="pc-top"><div><div class="pc-nb">Piste n° 4</div><h3>La Cimentelle</h3><div class="pc-lieu">Étaule (89)</div></div><span class="pc-badge">Aucune demande envoyée</span></div>
+      <p><b>Couchage :</b> Privatisation annoncée pour 20 à 25 personnes, 15 chambres, 25 lits (queen / king dans la plupart) : bon pour 5 couples.</p>
+      <p><b>Extérieur et activités :</b> Parc arboré, piscine chauffée d&#x27;avril à octobre, trampoline, baby-foot, ping-pong, pétanque. Petit-déjeuner compris.</p>
+      <p><b>Prix :</b> Aucun prix sans dates. <b>Disponibilité 5-9 mai :</b> inconnue.</p>
+      
+      <p><b>Trajet :</b> 5 h 05 max (Nantes) (centre-ville à centre-ville, sans trafic, estimation).</p>
+      <div class="pc-res"><b>Réserves</b><ul><li>Prix affiché « pour 20 à 25 personnes, coûts additifs au-delà » : le coût réel avec 21 est inconnu.</li><li>Seulement 8 avis (5,0 / 5).</li></ul></div>
+      <div class="pc-links"><a class="pc-link" href="https://www.airbnb.fr/rooms/39245896" target="_blank" rel="noopener">Airbnb</a></div>
+    </article>
+    <article class="pc-card">
+      <div class="pc-top"><div><div class="pc-nb">Piste n° 5</div><h3>Ambroisie</h3><div class="pc-lieu">Sermizelles (89)</div></div><span class="pc-badge">Aucune demande envoyée</span></div>
+      <p><b>Couchage :</b> 32 couchages, 12 chambres (doubles dans la plupart), 750 m². Une location partielle n&#x27;est pas précisée.</p>
+      <p><b>Extérieur et activités :</b> Parc clos de 1 ha, piscine chauffée, ping-pong, billard, portique, rivière la Cure accessible (à surveiller avec 11 enfants).</p>
+      <p><b>Prix :</b> Aucun prix de location affiché. <b>Disponibilité 5-9 mai :</b> inconnue.</p>
+      <p><b>Frais :</b> Ménage 350 €. Chauffage 80 € par jour (320 € sur 4 nuits si applicable). Caution 1 500 €. Draps et électricité inclus.</p>
+      <p><b>Trajet :</b> 5 h 04 max (Nantes) (centre-ville à centre-ville, sans trafic, estimation).</p>
+      <div class="pc-res"><b>Réserves</b><ul><li>Descriptif 2026 « susceptible de modifications pour 2027 ».</li><li>32 couchages : le prix risque d&#x27;être élevé pour 21.</li></ul></div>
+      <div class="pc-links"><a class="pc-link" href="https://www.gites-de-france.com/fr/bourgogne-franche-comte/yonne/ambroisie-h89g028727" target="_blank" rel="noopener">Gîtes de France H89G028727</a></div>
+    </article>
+    </div>
+    <div class="section">
+      <h2>En réserve</h2>
+      <p class="lead">Pistes plus faibles ou incomplètes, gardées pour mémoire.</p>
+      <ul class="pc-reserve"><li><a href="https://www.gites.fr/gites_gite-de-l-ange-blanc-8-chambres-20-personnes_lignieres_48998.htm" target="_blank" rel="noopener"><b>Gîte de l&#x27;Ange Blanc, Lignières (18)</b></a> : 20 personnes, plus un 2e gîte de 8 couchages sur demande (280 € la nuit). Piscine couverte chauffée toute l&#x27;année, 5 000 m². Prix de la nuitée absent, calendrier sans disponibilité lisible. Capacité pour 21 à confirmer. Trajet 4 h 23 max (Annecy).</li><li><a href="https://www.grandsgites.com/gite-58-cosy-vorroux-7164.htm" target="_blank" rel="noopener"><b>Cosy / La Grange, Crux-la-Ville (58)</b></a> : 25 couchages en 2 bâtiments, spa de nage intérieur, pas de piscine extérieure, jardin non décrit. Tarif indicatif semaine 5 316 € (au-dessus du budget), week-end 2 256 €. Trajet 4 h 53 max (Nantes).</li><li><a href="https://www.dsl-tours.fr/weekend-en-bourgogne/" target="_blank" rel="noopener"><b>Domaine Saint Loup, Saint-Loup-Géanges (71)</b></a> : Capacité annoncée 21 (Grandsgites) ou 23 (site) en 2 gîtes. Pas de piscine ni d&#x27;activités citées, parc de 4 000 m². Aucun prix. Trajet 5 h 59 max (Nantes), peu de marge.</li><li><a href="https://www.grandsgites.com/gite-71-vignes-morvan-813.htm" target="_blank" rel="noopener"><b>Entre Vignes et Morvan, Morlet (71)</b></a> : Formule 34 couchages, peu de lits doubles pour 5 couples, pas de piscine. Tarifs 2026, ponts fériés à part. Trajet 6 h 04 max (Nantes), peu de marge.</li></ul>
+      <p class="foot-note">Écartées de la liste : Château de Magny (semaines seulement), CasaGiga 46 (commune non publiée, trajet invérifiable), Chaudenay (15 couchages au tarif annoncé), Céron (20 personnes).</p>
+    </div>
   </section>
 </main>
 
